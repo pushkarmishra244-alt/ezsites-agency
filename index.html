@@ -247,7 +247,11 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav">
+<div class="preloader" id="preloader" aria-hidden="true"><div class="pre-inner"><span class="pre-logo">EZSITES<sup>®</sup></span><span class="pre-count mono" id="preCount">00</span></div><div class="pre-bar"><i id="preBar"></i></div></div>
+<div class="grid-overlay" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+<header class="nav" id="nav">
   <a class="logo" href="#top" aria-label="Ezsites home">EZSITES<sup>®</sup></a>
   <nav class="nav-links" aria-label="Primary">
     <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
@@ -265,31 +269,38 @@
 <main id="main">
 <!-- HERO — LAIN: giant sentence-case headline, recent works strip, intro, scroll cue -->
 <section class="hero" id="top">
-  <h1 class="hero-title reveal">We build websites <span class="quiet">found by</span> Google <span class="quiet">&amp;</span> <em>recommended by AI.</em></h1>
-  <div class="recent reveal">
-    <div class="recent-head"><span class="mono">Recent works</span><span class="mono muted">[ Concept Samples ] // websites</span></div>
-    <div class="recent-strip">
-      <a href="https://mockup-akhada-gym.vercel.app" target="_blank" rel="noopener"><img src="work/akhada.jpg" alt="Akhada Gym concept sample website" width="720" height="720"><span>Akhada Gym <i>// gym</i></span></a>
-      <a href="https://mockup-9to9-salon.vercel.app" target="_blank" rel="noopener"><img src="work/salon.jpg" alt="9to9 Salon and Spa concept sample website" width="720" height="720"><span>9to9 Salon &amp; Spa <i>// salon</i></span></a>
-      <a href="https://mockup-chanakya-garden.vercel.app" target="_blank" rel="noopener"><img src="work/banquet.jpg" alt="Chanakya Garden concept sample website" width="720" height="720"><span>Chanakya Garden <i>// banquet</i></span></a>
-      <a href="https://mockup-ranjeet-cab-taxi.vercel.app" target="_blank" rel="noopener"><img src="work/cab.jpg" alt="Ranjeet Cab Taxi concept sample website" width="720" height="720"><span>Ranjeet Cab Taxi <i>// cab fleet</i></span></a>
-    </div>
+  <div class="hero-meta mono"><span>[ Web Studio — Patna, India ]</span><span class="hide-m">Websites · SEO · GEO · AEO</span><span>LAT 25.59° · LON 85.14°</span></div>
+  <h1 class="hero-title" aria-label="We build websites found by Google and recommended by AI.">
+    <span class="line"><span class="line-in">We build websites</span></span>
+    <span class="line"><span class="line-in"><span class="quiet">found by</span> Google <span class="quiet">&amp;</span></span></span>
+    <span class="line"><span class="line-in"><em>recommended by AI.</em></span></span>
+  </h1>
+  <div class="recent">
+    <div class="recent-head"><span class="mono">Recent works</span><span class="mono muted" id="recentLabel">[ Concept Samples ] // websites</span></div>
+    <div class="marquee" id="recentMarquee"><div class="marquee-track" id="marqueeTrack">
+      <a class="mq-item" data-label="[ Akhada Gym ] // gym" href="https://mockup-akhada-gym.vercel.app" target="_blank" rel="noopener"><img src="work/akhada.jpg" alt="Akhada Gym concept sample website" width="720" height="720"><span>Akhada Gym <i>// gym</i></span></a>
+      <a class="mq-item" data-label="[ 9to9 Salon ] // salon" href="https://mockup-9to9-salon.vercel.app" target="_blank" rel="noopener"><img src="work/salon.jpg" alt="9to9 Salon and Spa concept sample website" width="720" height="720"><span>9to9 Salon &amp; Spa <i>// salon</i></span></a>
+      <a class="mq-item" data-label="[ Chanakya Garden ] // banquet" href="https://mockup-chanakya-garden.vercel.app" target="_blank" rel="noopener"><img src="work/banquet.jpg" alt="Chanakya Garden concept sample website" width="720" height="720"><span>Chanakya Garden <i>// banquet</i></span></a>
+      <a class="mq-item" data-label="[ Ranjeet Cab ] // cab fleet" href="https://mockup-ranjeet-cab-taxi.vercel.app" target="_blank" rel="noopener"><img src="work/cab.jpg" alt="Ranjeet Cab Taxi concept sample website" width="720" height="720"><span>Ranjeet Cab Taxi <i>// cab fleet</i></span></a>
+      <a class="mq-item" data-label="[ Cafe 13 ] // cafe" href="https://mockup-cafe-13.vercel.app" target="_blank" rel="noopener"><img src="work/cafe.jpg" alt="Cafe 13 concept sample website" width="720" height="720"><span>Cafe 13 <i>// cafe</i></span></a>
+      <a class="mq-item" data-label="[ Malatya Bakery ] // bakery" href="https://mockup-malatya-bakery.vercel.app" target="_blank" rel="noopener"><img src="work/bakery.jpg" alt="Malatya Bakery concept sample website" width="720" height="720"><span>Malatya Bakery <i>// bakery</i></span></a>
+    </div></div>
   </div>
-  <div class="hero-foot reveal">
-    <p class="intro"><strong>Ezsites is a Patna-based website development agency founded by Pushkar Mishra.</strong> We are a design and technology studio building websites, landing pages and products for startup founders and local businesses across India — engineered from day one for SEO, GEO and AEO, so customers find you whether they search on Google or ask an AI assistant.</p>
-    <div class="hero-actions">
-      <a class="btn" href="#contact">[ Get a free concept sample ]</a>
-      <a class="btn ghost" href="#pricing">[ See pricing ]</a>
+  <div class="hero-foot">
+    <p class="intro reveal"><strong>Ezsites is a Patna-based website development agency founded by Pushkar Mishra.</strong> We are a design and technology studio building websites, landing pages and products for startup founders and local businesses across India — engineered from day one for SEO, GEO and AEO, so customers find you whether they search on Google or ask an AI assistant.</p>
+    <div class="hero-actions reveal">
+      <a class="btn magnetic" href="#contact">[ Get a free concept sample ]</a>
+      <a class="btn ghost magnetic" href="#pricing">[ See pricing ]</a>
       <p class="mono muted price-note">Landing pages from ₹4,999<br>Database websites from ₹12,000<br>API products from ₹19,999</p>
     </div>
   </div>
-  <div class="scroll-row mono reveal"><span>[ Scroll Down ]</span><span class="hide-m">Websites · SEO · GEO · AEO</span><span>LAT 25.59° · LON 85.14°</span></div>
+  <div class="scroll-row mono"><span class="scroll-cue">[ Scroll Down ] <i aria-hidden="true">↓</i></span><span class="hide-m">39 concept samples · 15+ free tools</span><span>EST. PATNA, IN</span></div>
 </section>
 
 <!-- ABOUT -->
 <section id="about" class="section">
   <div class="sec-head reveal"><span class="bracket">[ About ]</span></div>
-  <p class="statement reveal">We are more than just a website vendor, we're your partners in getting <em>found</em>. We strip away the unnecessary spectacle to focus on rigorous, scalable websites that serve a definitive purpose — <em>customers</em>.</p>
+  <p class="statement scrub-words">We are more than just a website vendor, we're your partners in getting <em>found</em>. We strip away the unnecessary spectacle to focus on rigorous, scalable websites that serve a definitive purpose — <em>customers</em>.</p>
   <a class="text-link reveal" href="https://pushkar-portfolio-six.vercel.app" target="_blank" rel="noopener">More about Ezsites ↗</a>
   <div class="about-grid">
     <div class="reveal">
@@ -299,10 +310,10 @@
       <p class="sub">Every project is led by the person who designs and builds it, from the first call to launch day — in Hindi or English.</p>
     </div>
     <div class="stats reveal">
-      <div class="stat"><strong>39</strong><span>Concept samples built for local businesses</span></div>
-      <div class="stat"><strong>15+</strong><span>Free tools live for businesses &amp; freelancers</span></div>
+      <div class="stat"><strong data-count="39">39</strong><span>Concept samples built for local businesses</span></div>
+      <div class="stat"><strong data-count="15" data-suffix="+">15+</strong><span>Free tools live for businesses &amp; freelancers</span></div>
       <div class="stat"><strong>₹4,999</strong><span>Transparent starting price, no surprises</span></div>
-      <div class="stat"><strong>01</strong><span>Founder builds your site — you talk to the builder</span></div>
+      <div class="stat"><strong data-count="1" data-pad="2">01</strong><span>Founder builds your site — you talk to the builder</span></div>
     </div>
   </div>
 </section>
@@ -328,7 +339,8 @@
 <!-- SERVICES -->
 <section id="services" class="section">
   <div class="sec-head reveal"><span class="bracket">[ Services ]</span><span class="mono muted">Service <span id="svcCounter">01</span> / 09</span></div>
-  <div class="svc-list">
+  <div class="svc-preview" id="svcPreview" aria-hidden="true"><img id="svcPreviewImg" src="work/akhada.jpg" alt=""></div>
+  <div class="svc-list" id="svcList">
     <details class="svc reveal" open><summary><span class="svc-num mono">01</span><h3>Website Development</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>From concept to code. Complete business websites — services, photos, pricing, Google Maps, reviews and WhatsApp booking or ordering built in. Fast, responsive and built to convert. Every pixel earns its place.</p></details>
     <details class="svc reveal"><summary><span class="svc-num mono">02</span><h3>Founder Landing Pages</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Launch pages that explain your startup in 10 seconds and convert visitors into waitlist signups, demo calls and early customers. From ₹4,999.</p></details>
     <details class="svc reveal"><summary><span class="svc-num mono">03</span><h3>Startup MVP / Web Apps</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Validate fast with a real working product — auth, database, dashboards and third-party APIs. Built to grow from MVP to revenue.</p></details>
@@ -355,13 +367,13 @@
   <div class="sec-head reveal"><span class="bracket">[ Process ]</span><span class="mono muted">Phase <span id="phaseCounter">01</span> / 05</span></div>
   <h2 class="big-title reveal">From first sample <em>to final launch.</em></h2>
   <p class="mono muted reveal">05 phases · one route</p>
-  <div class="phases">
+  <div class="phases-wrap" id="phasesWrap"><div class="phases" id="phasesTrack">
     <article class="phase reveal"><span class="phase-num">01</span><div><h3>Free concept sample</h3><ul><li>We design your homepage concept first</li><li>You open it live, on your phone</li><li>Zero payment, zero commitment</li></ul></div></article>
     <article class="phase reveal"><span class="phase-num">02</span><div><h3>Feedback &amp; scope</h3><ul><li>You tell us what to change</li><li>Exact scope, price &amp; timeline</li><li>Agreed in writing before we start</li></ul></div></article>
     <article class="phase reveal"><span class="phase-num">03</span><div><h3>Build</h3><ul><li>Design, content &amp; integrations</li><li>Database / APIs where needed</li><li>Live progress links you can test</li></ul></div></article>
     <article class="phase reveal"><span class="phase-num">04</span><div><h3>Launch + optimisation</h3><ul><li>Deployed on your domain</li><li>SEO, GEO &amp; AEO setup</li><li>Google + AI can find and cite you</li></ul></div></article>
     <article class="phase reveal"><span class="phase-num">05</span><div><h3>Support &amp; growth</h3><ul><li>Updates &amp; new pages</li><li>Offer campaigns</li><li>Ongoing optimisation as you grow</li></ul></div></article>
-  </div>
+  </div></div>
   <p class="mono muted note reveal">RA 25h 35m · DEC +25° 35′ — Patna, Bihar</p>
 </section>
 
@@ -372,32 +384,32 @@
   <p class="sub reveal">A selection of our concept samples: websites built to stand out and perform. These are <strong>free homepage concepts</strong> designed for real local businesses — 39 built so far. Concept samples, not client work.</p>
   <a class="text-link reveal" href="#contact">Get your free sample ↗</a>
   <div class="works">
-    <a class="work reveal" href="https://mockup-akhada-gym.vercel.app" target="_blank" rel="noopener">
+    <a class="work reveal" data-cursor="See Detail" href="https://mockup-akhada-gym.vercel.app" target="_blank" rel="noopener">
       <span class="work-img"><img src="work/akhada.jpg" alt="Akhada Gym concept sample website homepage" loading="lazy" width="720" height="720"></span>
       <span class="work-name">Akhada Gym</span><span class="tags"><i>[Concept Sample]</i><i>[Gym]</i></span>
       <span class="work-desc">Membership plans, trainers &amp; member-management software section.</span><span class="see">See Detail ↗</span>
     </a>
-    <a class="work reveal" href="https://mockup-9to9-salon.vercel.app" target="_blank" rel="noopener">
+    <a class="work reveal" data-cursor="See Detail" href="https://mockup-9to9-salon.vercel.app" target="_blank" rel="noopener">
       <span class="work-img"><img src="work/salon.jpg" alt="9to9 Salon and Spa concept sample website homepage" loading="lazy" width="720" height="720"></span>
       <span class="work-name">9to9 Salon &amp; Spa</span><span class="tags"><i>[Concept Sample]</i><i>[Salon]</i></span>
       <span class="work-desc">Services, pricing &amp; WhatsApp booking for a 3-location salon.</span><span class="see">See Detail ↗</span>
     </a>
-    <a class="work reveal" href="https://mockup-chanakya-garden.vercel.app" target="_blank" rel="noopener">
+    <a class="work reveal" data-cursor="See Detail" href="https://mockup-chanakya-garden.vercel.app" target="_blank" rel="noopener">
       <span class="work-img"><img src="work/banquet.jpg" alt="Chanakya Garden banquet hall concept sample website homepage" loading="lazy" width="720" height="720"></span>
       <span class="work-name">Chanakya Garden</span><span class="tags"><i>[Concept Sample]</i><i>[Banquet]</i></span>
       <span class="work-desc">Wedding packages, gallery &amp; enquiry flow for a venue.</span><span class="see">See Detail ↗</span>
     </a>
-    <a class="work reveal" href="https://mockup-ranjeet-cab-taxi.vercel.app" target="_blank" rel="noopener">
+    <a class="work reveal" data-cursor="See Detail" href="https://mockup-ranjeet-cab-taxi.vercel.app" target="_blank" rel="noopener">
       <span class="work-img"><img src="work/cab.jpg" alt="Ranjeet Cab Taxi concept sample website homepage" loading="lazy" width="720" height="720"></span>
       <span class="work-name">Ranjeet Cab Taxi</span><span class="tags"><i>[Concept Sample]</i><i>[Cab Fleet]</i></span>
       <span class="work-desc">Fleet showcase, fare enquiry &amp; WhatsApp booking.</span><span class="see">See Detail ↗</span>
     </a>
-    <a class="work reveal" href="https://mockup-cafe-13.vercel.app" target="_blank" rel="noopener">
+    <a class="work reveal" data-cursor="See Detail" href="https://mockup-cafe-13.vercel.app" target="_blank" rel="noopener">
       <span class="work-img"><img src="work/cafe.jpg" alt="Cafe 13 concept sample website homepage" loading="lazy" width="720" height="720"></span>
       <span class="work-name">Cafe 13</span><span class="tags"><i>[Concept Sample]</i><i>[Cafe]</i></span>
       <span class="work-desc">Menu, ambience &amp; table enquiry for a Boring Road cafe.</span><span class="see">See Detail ↗</span>
     </a>
-    <a class="work reveal" href="https://mockup-malatya-bakery.vercel.app" target="_blank" rel="noopener">
+    <a class="work reveal" data-cursor="See Detail" href="https://mockup-malatya-bakery.vercel.app" target="_blank" rel="noopener">
       <span class="work-img"><img src="work/bakery.jpg" alt="Malatya Bakery concept sample website homepage" loading="lazy" width="720" height="720"></span>
       <span class="work-name">Malatya Bakery</span><span class="tags"><i>[Concept Sample]</i><i>[Bakery]</i></span>
       <span class="work-desc">Product showcase &amp; WhatsApp ordering for a bakery.</span><span class="see">See Detail ↗</span>
@@ -485,7 +497,7 @@
     </form>
   </div>
   <p class="work-names mono muted reveal">Akhada Gym · 9to9 Salon · Chanakya Garden · Ranjeet Cab · Cafe 13 · Malatya Bakery</p>
-  <div class="giant" aria-hidden="true">EZSITES</div>
+  <div class="giant" aria-hidden="true"><span>E</span><span>Z</span><span>S</span><span>I</span><span>T</span><span>E</span><span>S</span></div>
   <footer class="footer">
     <span>© 2026 Ezsites · Founded by Pushkar Mishra · Patna, India</span>
     <span class="hide-m">Concept samples shown are free homepage concepts, not client work.</span>
@@ -493,6 +505,9 @@
   </footer>
 </section>
 </main>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <script src="script.js" defer></script>
 </body>
 </html>
