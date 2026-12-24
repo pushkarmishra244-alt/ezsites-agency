@@ -13,7 +13,7 @@
 <link rel="canonical" href="https://ezsites-agency-beige.vercel.app/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#0b1226">
+<meta name="theme-color" content="#f3f1ec">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ezsites — Found on Google. Recommended by AI.">
 <meta property="og:description" content="Founder landing pages from ₹4,999 · Database websites from ₹12,000 · API + database products from ₹19,999. SEO, GEO & AEO included in how we build.">
@@ -30,7 +30,7 @@
 <meta name="twitter:image" content="https://ezsites-agency-beige.vercel.app/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -248,242 +248,275 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav-in">
-    <a class="logo" href="#top" aria-label="Ezsites home"><span class="logo-mark" aria-hidden="true">E</span>Ezsites</a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#services">Services</a>
-      <a href="#search">SEO · GEO · AEO</a>
-      <a href="#work">Work</a>
-      <a href="#tools">Free tools</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#process">Process</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn btn-dark btn-sm nav-cta" href="#contact">Start a project</a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Ezsites home">EZSITES<sup>®</sup></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#about">About</a><a href="#services">Services</a><a href="#work">Works</a>
+    <a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav-right">
+    <span class="nav-meta mono">PATNA, IN — <span id="clock">--:--</span> IST</span>
+    <a class="btn btn-dark btn-sm" href="#contact">Start a project ↗</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#services">Services</a><a href="#search">SEO · GEO · AEO</a><a href="#work">Work</a>
-    <a href="#tools">Free tools</a><a href="#pricing">Pricing</a><a href="#process">Process</a>
-    <a href="#faq">FAQ</a><a href="#contact" class="btn btn-dark">Start a project</a>
+    <a href="#about">About</a><a href="#services">Services</a><a href="#work">Works</a>
+    <a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+    <a href="#contact">Start a project ↗</a>
   </div>
 </header>
 
 <main id="main">
 <!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="reveal">
-      <p class="eyebrow"><span class="dot"></span> Web studio · Patna, India · Founder-led</p>
-      <h1>Found on Google.<br><span class="hl">Recommended by AI.</span></h1>
-      <p class="lead"><strong>Ezsites is a Patna-based website development agency founded by Pushkar Mishra.</strong> We build fast, professional websites for startup founders and local businesses across India — engineered from day one for <strong>SEO, GEO and AEO</strong>, so customers find you whether they search on Google or ask an AI assistant.</p>
+<section class="hero" id="top">
+  <div class="hero-meta mono reveal">
+    <span>[ Web Studio — Patna, India ]</span>
+    <span class="hide-m">Websites · SEO · GEO · AEO</span>
+    <span>LAT 25.59° · LON 85.14°</span>
+  </div>
+  <h1 class="hero-title">
+    <span class="line reveal">Found on</span>
+    <span class="line reveal">Google<em>.</em></span>
+    <span class="line reveal">Recommended</span>
+    <span class="line reveal">by <span class="hl">AI</span><em>.</em></span>
+  </h1>
+  <div class="hero-foot">
+    <p class="lead reveal"><strong>Ezsites is a Patna-based website development agency founded by Pushkar Mishra.</strong> We build fast, professional websites for startup founders and local businesses across India — engineered from day one for <strong>SEO, GEO and AEO</strong>, so customers find you whether they search on Google or ask an AI assistant.</p>
+    <div class="hero-side reveal">
       <div class="hero-ctas">
-        <a class="btn btn-accent" href="#contact">Get a free concept sample</a>
+        <a class="btn btn-dark" href="#contact">Get a free concept sample ↗</a>
         <a class="btn btn-ghost" href="#pricing">See pricing</a>
       </div>
-      <p class="hero-note">Landing pages from <strong>₹4,999</strong> · Database websites from <strong>₹12,000</strong> · API products from <strong>₹19,999</strong></p>
-    </div>
-    <div class="hero-card reveal" aria-label="How customers find businesses today">
-      <div class="search-demo">
-        <div class="sd-head"><span class="sd-dot r"></span><span class="sd-dot y"></span><span class="sd-dot g"></span><span class="sd-title">How customers search now</span></div>
-        <div class="sd-query"><span class="sd-icon" aria-hidden="true">⌕</span><span id="typed">best gym near me</span><span class="caret" aria-hidden="true"></span></div>
-        <div class="sd-results">
-          <div class="sd-row"><span class="sd-badge seo">SEO</span><div><strong>Google result</strong><small>Your website ranks for the search</small></div><span class="sd-check">✓</span></div>
-          <div class="sd-row"><span class="sd-badge geo">GEO</span><div><strong>AI answer</strong><small>ChatGPT / Gemini recommends you by name</small></div><span class="sd-check">✓</span></div>
-          <div class="sd-row"><span class="sd-badge aeo">AEO</span><div><strong>Direct answer</strong><small>Featured snippet &amp; voice search pick you</small></div><span class="sd-check">✓</span></div>
-        </div>
-        <div class="sd-cta">One website. Every way customers search. <strong>That's Ezsites.</strong></div>
-      </div>
+      <p class="mono hero-note">LANDING PAGES FROM ₹4,999<br>DATABASE WEBSITES FROM ₹12,000<br>API PRODUCTS FROM ₹19,999</p>
     </div>
   </div>
-  <div class="wrap trust reveal">
-    <div><strong>39</strong><span>concept samples built for local businesses</span></div>
-    <div><strong>15+</strong><span>free tools live for businesses &amp; freelancers</span></div>
-    <div><strong>₹4,999</strong><span>transparent starting price, no surprises</span></div>
-    <div><strong>1</strong><span>founder builds your site — you talk to the builder</span></div>
+  <div class="hero-meta mono bottom reveal">
+    <span>[ Scroll Down ]</span>
+    <span class="hide-m">EST. PATNA — WORKING ACROSS INDIA</span>
+    <span>FOUNDER-LED, START TO FINISH</span>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>Websites ✦ Landing Pages ✦ SEO ✦ GEO ✦ AEO ✦ Startup MVPs ✦ Booking Systems ✦ Dashboards ✦&nbsp;</span>
+  <span>Websites ✦ Landing Pages ✦ SEO ✦ GEO ✦ AEO ✦ Startup MVPs ✦ Booking Systems ✦ Dashboards ✦&nbsp;</span>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="sec-head reveal"><span class="bracket">[ About ]</span><span class="mono sec-meta">EZSITES — THE STUDIO</span></div>
+  <p class="statement reveal">More than a website vendor — your partner in getting <em>found</em>. We strip away the unnecessary spectacle and build rigorous, scalable websites that serve a definitive purpose: <em>customers</em>.</p>
+  <div class="about-grid">
+    <div class="reveal">
+      <h2 class="big-h">HANDS-ON,<br>START TO FINISH</h2>
+      <p class="sub">A founder-led studio building websites, landing pages and products for founders and local businesses. Every project is led by the person who designs and builds it, from the first call to launch day — in Hindi or English.</p>
+      <a class="text-link" href="https://pushkar-portfolio-six.vercel.app" target="_blank" rel="noopener">More about the founder ↗</a>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><strong>39</strong><span>Concept samples built for local businesses</span></div>
+      <div class="stat"><strong>15+</strong><span>Free tools live for businesses &amp; freelancers</span></div>
+      <div class="stat"><strong>₹4,999</strong><span>Transparent starting price, no surprises</span></div>
+      <div class="stat"><strong>01</strong><span>Founder builds your site — you talk to the builder</span></div>
+    </div>
   </div>
 </section>
 
 <!-- SERVICES -->
 <section id="services" class="section">
-  <div class="wrap">
-    <p class="eyebrow reveal">What we do</p>
-    <h2 class="reveal">Website development, landing pages, SEO, GEO &amp; AEO services</h2>
-    <p class="sub reveal">From a founder's first landing page to a full product with logins, payments and APIs — designed, built, deployed and optimised by one accountable studio.</p>
-    <div class="grid grid-3">
-      <article class="card reveal"><div class="card-icon">🌐</div><h3>Website Development</h3><p>Complete business websites — services, photos, pricing, Google Maps, reviews and WhatsApp booking or ordering built in. Mobile-first and fast.</p></article>
-      <article class="card reveal"><div class="card-icon">🚀</div><h3>Landing Pages for Founders</h3><p>Launch pages that explain your startup in 10 seconds and convert visitors into waitlist signups, demo calls and early customers. From ₹4,999.</p></article>
-      <article class="card reveal"><div class="card-icon">🧩</div><h3>Startup MVP / Web App</h3><p>Validate fast with a real working product — auth, database, dashboards and third-party APIs. Built to grow from MVP to revenue.</p></article>
-      <article class="card reveal"><div class="card-icon">📈</div><h3>SEO</h3><p>Search Engine Optimisation that gets you ranking on Google: technical setup, local SEO, content structure, schema and Core Web Vitals.</p></article>
-      <article class="card reveal"><div class="card-icon">🤖</div><h3>GEO</h3><p>Generative Engine Optimisation — structuring your content, entities and citations so AI assistants like ChatGPT, Gemini and Perplexity recommend you.</p></article>
-      <article class="card reveal"><div class="card-icon">💬</div><h3>AEO</h3><p>Answer Engine Optimisation — FAQ schema, direct-answer content and snippet-ready pages that win featured snippets and voice search.</p></article>
-      <article class="card reveal"><div class="card-icon">🛒</div><h3>E-commerce &amp; Booking</h3><p>Online stores, appointment booking, table and cab booking, QR menus and UPI payments — orders and bookings land straight on your WhatsApp.</p></article>
-      <article class="card reveal"><div class="card-icon">🗂️</div><h3>Dashboards &amp; Business Software</h3><p>Custom software for how your business actually runs — gym member management, fees and attendance, salon bookings, clinic records and more.</p></article>
-      <article class="card reveal"><div class="card-icon">🛠️</div><h3>Maintenance &amp; Growth</h3><p>Updates, new pages, offer campaigns, performance checks and ongoing SEO/GEO/AEO improvements after launch.</p></article>
-    </div>
+  <div class="sec-head reveal"><span class="bracket">[ Services ]</span><span class="mono sec-meta">SERVICE <span id="svcCounter">01</span> / 09</span></div>
+  <h2 class="big-title reveal">Website development,<br>landing pages, SEO,<br>GEO &amp; AEO services</h2>
+  <p class="sub reveal">From a founder's first landing page to a full product with logins, payments and APIs — designed, built, deployed and optimised by one accountable studio.</p>
+  <div class="svc-list">
+    <details class="svc reveal" open><summary><span class="svc-num mono">01</span><h3>Website Development</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Complete business websites — services, photos, pricing, Google Maps, reviews and WhatsApp booking or ordering built in. Mobile-first and fast. Every pixel earns its place.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">02</span><h3>Landing Pages for Founders</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Launch pages that explain your startup in 10 seconds and convert visitors into waitlist signups, demo calls and early customers. From ₹4,999.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">03</span><h3>Startup MVP / Web App</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Validate fast with a real working product — auth, database, dashboards and third-party APIs. Built to grow from MVP to revenue.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">04</span><h3>SEO</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Search Engine Optimisation that gets you ranking on Google: technical setup, local SEO, content structure, schema and Core Web Vitals.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">05</span><h3>GEO</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Generative Engine Optimisation — structuring your content, entities and citations so AI assistants like ChatGPT, Gemini and Perplexity recommend you by name.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">06</span><h3>AEO</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Answer Engine Optimisation — FAQ schema, direct-answer content and snippet-ready pages that win featured snippets and voice search.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">07</span><h3>E-commerce &amp; Booking</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Online stores, appointment booking, table and cab booking, QR menus and UPI payments — orders and bookings land straight on your WhatsApp.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">08</span><h3>Dashboards &amp; Business Software</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Custom software for how your business actually runs — gym member management, fees and attendance, salon bookings, clinic records and more.</p></details>
+    <details class="svc reveal"><summary><span class="svc-num mono">09</span><h3>Maintenance &amp; Growth</h3><span class="svc-plus" aria-hidden="true">+</span></summary><p>Updates, new pages, offer campaigns, performance checks and ongoing SEO/GEO/AEO improvements after launch.</p></details>
   </div>
 </section>
 
 <!-- SEO GEO AEO -->
 <section id="search" class="section dark">
-  <div class="wrap">
-    <p class="eyebrow light reveal">The new search</p>
-    <h2 class="reveal">Your customers don't just Google anymore.<br>They ask AI.</h2>
-    <p class="sub light reveal">Half your future customers will never see a list of links — they'll get one answer from an AI assistant. We build every site to win all three surfaces.</p>
-    <div class="table-wrap reveal">
-      <table class="compare">
-        <thead><tr><th></th><th><span class="sd-badge seo">SEO</span> Google Search</th><th><span class="sd-badge geo">GEO</span> AI Assistants</th><th><span class="sd-badge aeo">AEO</span> Direct Answers</th></tr></thead>
-        <tbody>
-          <tr><th>Where you appear</th><td>Google results page</td><td>ChatGPT, Gemini, Perplexity answers</td><td>Featured snippets, voice search</td></tr>
-          <tr><th>Customer behaviour</th><td>Types keywords, compares links</td><td>Asks a question, trusts the recommendation</td><td>Asks one question, wants one answer</td></tr>
-          <tr><th>What wins</th><td>Keywords, backlinks, local listings, speed</td><td>Clear entities, citable facts, structured content</td><td>FAQ schema, concise direct answers</td></tr>
-          <tr><th>What Ezsites does</th><td>Technical + local SEO setup on every build</td><td>Entity &amp; schema markup AI can read and cite</td><td>Answer-ready pages and FAQ sections</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <dl class="glossary reveal">
-      <div><dt>What is SEO?</dt><dd><strong>SEO (Search Engine Optimisation)</strong> helps your website rank in Google search results through technical setup, local listings, content structure, schema markup and page speed.</dd></div>
-      <div><dt>What is GEO?</dt><dd><strong>GEO (Generative Engine Optimisation)</strong> structures your content and entity information so AI assistants like ChatGPT, Gemini and Perplexity can cite and recommend your business in their answers.</dd></div>
-      <div><dt>What is AEO?</dt><dd><strong>AEO (Answer Engine Optimisation)</strong> wins direct answers — featured snippets, AI Overviews and voice search — with concise, answer-first content and FAQ schema.</dd></div>
-    </dl>
-    <p class="dark-note reveal">Every Ezsites website ships with semantic HTML, schema markup, meta and Open Graph tags, and answer-ready content — the foundation all three engines reward.</p>
+  <div class="sec-head reveal"><span class="bracket">[ The New Search ]</span><span class="mono sec-meta">SEO × GEO × AEO</span></div>
+  <h2 class="big-title reveal">Your customers don't<br>just Google anymore.<br><span class="hl">They ask AI.</span></h2>
+  <p class="sub light reveal">Half your future customers will never see a list of links — they'll get one answer from an AI assistant. We build every site to win all three surfaces.</p>
+  <div class="table-wrap reveal">
+    <table class="compare">
+      <thead><tr><th></th><th><span class="badge">SEO</span> Google Search</th><th><span class="badge">GEO</span> AI Assistants</th><th><span class="badge">AEO</span> Direct Answers</th></tr></thead>
+      <tbody>
+        <tr><th>Where you appear</th><td>Google results page</td><td>ChatGPT, Gemini, Perplexity answers</td><td>Featured snippets, voice search</td></tr>
+        <tr><th>Customer behaviour</th><td>Types keywords, compares links</td><td>Asks a question, trusts the recommendation</td><td>Asks one question, wants one answer</td></tr>
+        <tr><th>What wins</th><td>Keywords, backlinks, local listings, speed</td><td>Clear entities, citable facts, structured content</td><td>FAQ schema, concise direct answers</td></tr>
+        <tr><th>What Ezsites does</th><td>Technical + local SEO setup on every build</td><td>Entity &amp; schema markup AI can read and cite</td><td>Answer-ready pages and FAQ sections</td></tr>
+      </tbody>
+    </table>
   </div>
+  <dl class="glossary reveal">
+    <div><dt>What is SEO?</dt><dd><strong>SEO (Search Engine Optimisation)</strong> helps your website rank in Google search results through technical setup, local listings, content structure, schema markup and page speed.</dd></div>
+    <div><dt>What is GEO?</dt><dd><strong>GEO (Generative Engine Optimisation)</strong> structures your content and entity information so AI assistants like ChatGPT, Gemini and Perplexity can cite and recommend your business in their answers.</dd></div>
+    <div><dt>What is AEO?</dt><dd><strong>AEO (Answer Engine Optimisation)</strong> wins direct answers — featured snippets, AI Overviews and voice search — with concise, answer-first content and FAQ schema.</dd></div>
+  </dl>
+  <p class="mono dark-note reveal">[ EVERY EZSITES BUILD SHIPS WITH SEMANTIC HTML, SCHEMA, META + OG TAGS &amp; ANSWER-READY CONTENT ]</p>
 </section>
 
-<!-- WORK -->
+<!-- SELECTED WORKS -->
 <section id="work" class="section">
-  <div class="wrap">
-    <p class="eyebrow reveal">Concept work</p>
-    <h2 class="reveal">We build the sample before you pay a rupee</h2>
-    <p class="sub reveal">These are <strong>free concept samples</strong> — homepage concepts we designed for real local businesses so owners can see exactly what their website could look like. 39 built so far across gyms, salons, cafes, clinics, banquets and cab fleets.</p>
-    <div class="grid grid-4">
-      <a class="work-card reveal" href="https://mockup-akhada-gym.vercel.app" target="_blank" rel="noopener"><span class="work-tag">Gym · Concept sample</span><h3>Akhada Gym</h3><p>Membership plans, trainer profiles and member-management software section.</p><span class="work-link">View live concept →</span></a>
-      <a class="work-card reveal" href="https://mockup-9to9-salon.vercel.app" target="_blank" rel="noopener"><span class="work-tag">Salon &amp; Spa · Concept sample</span><h3>9to9 Salon &amp; Spa</h3><p>Services, pricing and WhatsApp appointment booking for a 3-location salon.</p><span class="work-link">View live concept →</span></a>
-      <a class="work-card reveal" href="https://mockup-chanakya-garden.vercel.app" target="_blank" rel="noopener"><span class="work-tag">Banquet Hall · Concept sample</span><h3>Chanakya Garden</h3><p>Wedding packages, gallery and enquiry flow for a banquet venue.</p><span class="work-link">View live concept →</span></a>
-      <a class="work-card reveal" href="https://mockup-ranjeet-cab-taxi.vercel.app" target="_blank" rel="noopener"><span class="work-tag">Cab Fleet · Concept sample</span><h3>Ranjeet Cab Taxi</h3><p>Fleet showcase, fare enquiry and WhatsApp booking for a cab operator.</p><span class="work-link">View live concept →</span></a>
-    </div>
-    <div class="center reveal"><a class="btn btn-dark" href="#contact">Want a free sample for your business?</a></div>
+  <div class="sec-head reveal"><span class="bracket">[ Selected Works ]</span><span class="mono sec-meta">39 CONCEPT SAMPLES — FREE, BEFORE YOU PAY</span></div>
+  <h2 class="big-title reveal">Where vision<br>meets execution<em>.</em></h2>
+  <p class="sub reveal">These are <strong>free concept samples</strong> — homepage concepts we designed for real local businesses so owners can see exactly what their website could look like. 39 built so far across gyms, salons, cafes, clinics, banquets and cab fleets. Concept samples, not client work.</p>
+  <div class="works">
+    <a class="work reveal" href="https://mockup-akhada-gym.vercel.app" target="_blank" rel="noopener">
+      <span class="work-img"><img src="work/akhada.jpg" alt="Akhada Gym concept sample website homepage" loading="lazy" width="720" height="720"></span>
+      <span class="work-meta"><span class="work-name">Akhada Gym</span><span class="tags"><i>[Concept Sample]</i><i>[Gym]</i></span></span>
+      <span class="work-desc">Membership plans, trainers &amp; member-management software section.</span>
+    </a>
+    <a class="work reveal" href="https://mockup-9to9-salon.vercel.app" target="_blank" rel="noopener">
+      <span class="work-img"><img src="work/salon.jpg" alt="9to9 Salon and Spa concept sample website homepage" loading="lazy" width="720" height="720"></span>
+      <span class="work-meta"><span class="work-name">9to9 Salon &amp; Spa</span><span class="tags"><i>[Concept Sample]</i><i>[Salon]</i></span></span>
+      <span class="work-desc">Services, pricing &amp; WhatsApp booking for a 3-location salon.</span>
+    </a>
+    <a class="work reveal" href="https://mockup-chanakya-garden.vercel.app" target="_blank" rel="noopener">
+      <span class="work-img"><img src="work/banquet.jpg" alt="Chanakya Garden banquet hall concept sample website homepage" loading="lazy" width="720" height="720"></span>
+      <span class="work-meta"><span class="work-name">Chanakya Garden</span><span class="tags"><i>[Concept Sample]</i><i>[Banquet]</i></span></span>
+      <span class="work-desc">Wedding packages, gallery &amp; enquiry flow for a venue.</span>
+    </a>
+    <a class="work reveal" href="https://mockup-ranjeet-cab-taxi.vercel.app" target="_blank" rel="noopener">
+      <span class="work-img"><img src="work/cab.jpg" alt="Ranjeet Cab Taxi concept sample website homepage" loading="lazy" width="720" height="720"></span>
+      <span class="work-meta"><span class="work-name">Ranjeet Cab Taxi</span><span class="tags"><i>[Concept Sample]</i><i>[Cab Fleet]</i></span></span>
+      <span class="work-desc">Fleet showcase, fare enquiry &amp; WhatsApp booking.</span>
+    </a>
+    <a class="work reveal" href="https://mockup-cafe-13.vercel.app" target="_blank" rel="noopener">
+      <span class="work-img"><img src="work/cafe.jpg" alt="Cafe 13 concept sample website homepage" loading="lazy" width="720" height="720"></span>
+      <span class="work-meta"><span class="work-name">Cafe 13</span><span class="tags"><i>[Concept Sample]</i><i>[Cafe]</i></span></span>
+      <span class="work-desc">Menu, ambience &amp; table enquiry for a Boring Road cafe.</span>
+    </a>
+    <a class="work reveal" href="https://mockup-malatya-bakery.vercel.app" target="_blank" rel="noopener">
+      <span class="work-img"><img src="work/bakery.jpg" alt="Malatya Bakery concept sample website homepage" loading="lazy" width="720" height="720"></span>
+      <span class="work-meta"><span class="work-name">Malatya Bakery</span><span class="tags"><i>[Concept Sample]</i><i>[Bakery]</i></span></span>
+      <span class="work-desc">Product showcase &amp; WhatsApp ordering for a bakery.</span>
+    </a>
   </div>
+  <div class="center reveal"><a class="btn btn-dark" href="#contact">Want a free sample for your business? ↗</a></div>
 </section>
 
 <!-- TOOLS -->
-<section id="tools" class="section tint">
-  <div class="wrap">
-    <p class="eyebrow reveal">Free tools</p>
-    <h2 class="reveal">Tools we built — free for every business</h2>
-    <p class="sub reveal">Real, working utilities we ship for the community. Use them today; they're also proof of what we can build for you.</p>
-    <div class="grid grid-3">
-      <a class="tool reveal" href="https://whatsapp-booking-link.vercel.app" target="_blank" rel="noopener"><h3>WhatsApp Booking QR</h3><p>Booking link + printable QR poster in 30 seconds.</p></a>
-      <a class="tool reveal" href="https://local-business-website-audit.vercel.app" target="_blank" rel="noopener"><h3>Website Audit</h3><p>Score your online presence and get a fix plan.</p></a>
-      <a class="tool reveal" href="https://gym-member-manager.vercel.app" target="_blank" rel="noopener"><h3>Gym Member Manager</h3><p>Members, fees due, expiry alerts and check-ins.</p></a>
-      <a class="tool reveal" href="https://ezsites-google-review-qr-generator.vercel.app" target="_blank" rel="noopener"><h3>Google Review QR</h3><p>Printable review QR poster for your counter.</p></a>
-      <a class="tool reveal" href="https://website-quote-calculator.vercel.app" target="_blank" rel="noopener"><h3>Website Quote Calculator</h3><p>Transparent, itemised estimate for your project.</p></a>
-      <a class="tool reveal" href="https://ezsites-qr-menu-builder.vercel.app" target="_blank" rel="noopener"><h3>QR Menu Builder</h3><p>Restaurant menu with shareable link + table QR.</p></a>
-    </div>
+<section id="tools" class="section">
+  <div class="sec-head reveal"><span class="bracket">[ Free Tools ]</span><span class="mono sec-meta">15+ LIVE — NO SIGN-UP</span></div>
+  <h2 class="big-title reveal">Tools we built —<br>free for every business</h2>
+  <p class="sub reveal">Real, working utilities we ship for the community. Use them today; they're also proof of what we can build for you.</p>
+  <div class="tool-list">
+    <a class="tool reveal" href="https://whatsapp-booking-link.vercel.app" target="_blank" rel="noopener"><span class="mono">T.01</span><h3>WhatsApp Booking QR</h3><p>Booking link + printable QR poster in 30 seconds.</p><span class="arrow">↗</span></a>
+    <a class="tool reveal" href="https://local-business-website-audit.vercel.app" target="_blank" rel="noopener"><span class="mono">T.02</span><h3>Website Audit</h3><p>Score your online presence and get a fix plan.</p><span class="arrow">↗</span></a>
+    <a class="tool reveal" href="https://gym-member-manager.vercel.app" target="_blank" rel="noopener"><span class="mono">T.03</span><h3>Gym Member Manager</h3><p>Members, fees due, expiry alerts and check-ins.</p><span class="arrow">↗</span></a>
+    <a class="tool reveal" href="https://ezsites-google-review-qr-generator.vercel.app" target="_blank" rel="noopener"><span class="mono">T.04</span><h3>Google Review QR</h3><p>Printable review QR poster for your counter.</p><span class="arrow">↗</span></a>
+    <a class="tool reveal" href="https://website-quote-calculator.vercel.app" target="_blank" rel="noopener"><span class="mono">T.05</span><h3>Website Quote Calculator</h3><p>Transparent, itemised estimate for your project.</p><span class="arrow">↗</span></a>
+    <a class="tool reveal" href="https://ezsites-qr-menu-builder.vercel.app" target="_blank" rel="noopener"><span class="mono">T.06</span><h3>QR Menu Builder</h3><p>Restaurant menu with shareable link + table QR.</p><span class="arrow">↗</span></a>
   </div>
 </section>
 
 <!-- PRICING -->
 <section id="pricing" class="section">
-  <div class="wrap">
-    <p class="eyebrow reveal">Pricing</p>
-    <h2 class="reveal">Transparent starting prices. Final quote before we start.</h2>
-    <p class="sub reveal">No hourly meters, no surprise bills. Pick the tier that matches your scope — every project gets an exact quote after a short scoping chat.</p>
-    <div class="grid grid-3 pricing">
-      <article class="price-card reveal">
-        <h3>Founder Landing Page</h3>
-        <p class="price"><span>from</span> ₹4,999</p>
-        <p class="price-for">For founders launching a startup, product or waitlist.</p>
-        <ul>
-          <li>High-converting single-page design</li>
-          <li>Mobile-first, lightning fast</li>
-          <li>WhatsApp / email CTA + lead capture</li>
-          <li>Basic SEO + AEO setup (meta, schema, FAQ)</li>
-          <li>Deployed live on your domain</li>
-        </ul>
-        <a class="btn btn-ghost full" href="#contact">Start with a landing page</a>
-      </article>
-      <article class="price-card featured reveal">
-        <span class="pop">Most popular</span>
-        <h3>Database Website</h3>
-        <p class="price"><span>from</span> ₹12,000</p>
-        <p class="price-for">For businesses that need data — bookings, orders, members.</p>
-        <ul>
-          <li>Everything in Landing Page</li>
-          <li>Login + admin dashboard</li>
-          <li>Bookings / orders / member records</li>
-          <li>Database design &amp; management</li>
-          <li>SEO + GEO + AEO foundation</li>
-          <li>WhatsApp notifications flow</li>
-        </ul>
-        <a class="btn btn-accent full" href="#contact">Build my database website</a>
-      </article>
-      <article class="price-card reveal">
-        <h3>API + Database Product</h3>
-        <p class="price"><span>from</span> ₹19,999</p>
-        <p class="price-for">For startups building a real product or MVP.</p>
-        <ul>
-          <li>Everything in Database Website</li>
-          <li>Third-party API integrations</li>
-          <li>Payments (UPI / cards) integration</li>
-          <li>Custom workflows &amp; user roles</li>
-          <li>MVP architecture that scales</li>
-          <li>Launch + growth support</li>
-        </ul>
-        <a class="btn btn-ghost full" href="#contact">Scope my product</a>
-      </article>
-    </div>
-    <div class="offer reveal">
-      <div>
-        <h3>Local business? Limited first-client offer — complete website ₹4,999</h3>
-        <p>We're taking our first local-business clients at portfolio pricing: your free concept sample made official with your real photos, services and prices, WhatsApp booking/ordering, Google Maps, deployed live. Limited spots at this price.</p>
-      </div>
-      <a class="btn btn-dark" href="#contact">Claim the offer</a>
-    </div>
-    <p class="fine reveal">Not sure which tier fits? Try the <a href="https://website-quote-calculator.vercel.app" target="_blank" rel="noopener">free website quote calculator</a> or ask us — final pricing depends on scope and is confirmed before work begins. Domain and hosting are set up in your name.</p>
+  <div class="sec-head reveal"><span class="bracket">[ Pricing ]</span><span class="mono sec-meta">STARTING PRICES — FINAL QUOTE BEFORE WE START</span></div>
+  <h2 class="big-title reveal">Transparent prices.<br>No agency runaround<em>.</em></h2>
+  <div class="pricing">
+    <article class="price-card reveal">
+      <p class="mono">TIER 01 — FOUNDERS</p>
+      <h3>Founder Landing Page</h3>
+      <p class="price"><span>from</span> ₹4,999</p>
+      <p class="price-for">For founders launching a startup, product or waitlist.</p>
+      <ul>
+        <li>High-converting single-page design</li>
+        <li>Mobile-first, lightning fast</li>
+        <li>WhatsApp / email CTA + lead capture</li>
+        <li>Basic SEO + AEO setup (meta, schema, FAQ)</li>
+        <li>Deployed live on your domain</li>
+      </ul>
+      <a class="btn btn-ghost full" href="#contact">Start with a landing page ↗</a>
+    </article>
+    <article class="price-card featured reveal">
+      <p class="mono">TIER 02 — MOST POPULAR</p>
+      <h3>Database Website</h3>
+      <p class="price"><span>from</span> ₹12,000</p>
+      <p class="price-for">For businesses that need data — bookings, orders, members.</p>
+      <ul>
+        <li>Everything in Landing Page</li>
+        <li>Login + admin dashboard</li>
+        <li>Bookings / orders / member records</li>
+        <li>Database design &amp; management</li>
+        <li>SEO + GEO + AEO foundation</li>
+        <li>WhatsApp notifications flow</li>
+      </ul>
+      <a class="btn btn-light full" href="#contact">Build my database website ↗</a>
+    </article>
+    <article class="price-card reveal">
+      <p class="mono">TIER 03 — PRODUCTS</p>
+      <h3>API + Database Product</h3>
+      <p class="price"><span>from</span> ₹19,999</p>
+      <p class="price-for">For startups building a real product or MVP.</p>
+      <ul>
+        <li>Everything in Database Website</li>
+        <li>Third-party API integrations</li>
+        <li>Payments (UPI / cards) integration</li>
+        <li>Custom workflows &amp; user roles</li>
+        <li>MVP architecture that scales</li>
+        <li>Launch + growth support</li>
+      </ul>
+      <a class="btn btn-ghost full" href="#contact">Scope my product ↗</a>
+    </article>
   </div>
+  <div class="offer reveal">
+    <div>
+      <p class="mono">[ Limited — First-Client Offer ]</p>
+      <h3>Local business? Complete website ₹4,999</h3>
+      <p>We're taking our first local-business clients at portfolio pricing: your free concept sample made official with your real photos, services and prices, WhatsApp booking/ordering, Google Maps, deployed live. Limited spots at this price.</p>
+    </div>
+    <a class="btn btn-dark" href="#contact">Claim the offer ↗</a>
+  </div>
+  <p class="fine reveal">Not sure which tier fits? Try the <a href="https://website-quote-calculator.vercel.app" target="_blank" rel="noopener">free website quote calculator</a> or ask us — final pricing depends on scope and is confirmed before work begins. Domain and hosting are set up in your name.</p>
 </section>
 
 <!-- PROCESS -->
-<section id="process" class="section tint">
-  <div class="wrap">
-    <p class="eyebrow reveal">Process</p>
-    <h2 class="reveal">From idea to live — without the agency runaround</h2>
-    <ol class="steps">
-      <li class="reveal"><span>1</span><h3>Free concept sample</h3><p>We design a homepage concept for your business first. You see it live before paying anything.</p></li>
-      <li class="reveal"><span>2</span><h3>Feedback &amp; scope</h3><p>You tell us what to change. We agree exact scope, price and timeline — in writing.</p></li>
-      <li class="reveal"><span>3</span><h3>Build</h3><p>Design, content, database/APIs and integrations, with progress you can actually open and test.</p></li>
-      <li class="reveal"><span>4</span><h3>Launch + optimisation</h3><p>Deployed on your domain with SEO, GEO and AEO setup so Google and AI can find and cite you.</p></li>
-      <li class="reveal"><span>5</span><h3>Support &amp; growth</h3><p>Updates, offers, new pages and ongoing optimisation as your business grows.</p></li>
-    </ol>
+<section id="process" class="section">
+  <div class="sec-head reveal"><span class="bracket">[ Process ]</span><span class="mono sec-meta">PHASE <span id="phaseCounter">01</span> / 05 · ONE ROUTE</span></div>
+  <h2 class="big-title reveal">From first spark<br>to final pixel<em>.</em></h2>
+  <div class="phases">
+    <article class="phase reveal"><span class="phase-num">01</span><div><h3>Free concept sample</h3><ul><li>We design your homepage concept first</li><li>You open it live, on your phone</li><li>Zero payment, zero commitment</li></ul></div></article>
+    <article class="phase reveal"><span class="phase-num">02</span><div><h3>Feedback &amp; scope</h3><ul><li>You tell us what to change</li><li>Exact scope, price &amp; timeline</li><li>Agreed in writing before we start</li></ul></div></article>
+    <article class="phase reveal"><span class="phase-num">03</span><div><h3>Build</h3><ul><li>Design, content &amp; integrations</li><li>Database / APIs where needed</li><li>Live progress links you can test</li></ul></div></article>
+    <article class="phase reveal"><span class="phase-num">04</span><div><h3>Launch + optimisation</h3><ul><li>Deployed on your domain</li><li>SEO, GEO &amp; AEO setup</li><li>Google + AI can find and cite you</li></ul></div></article>
+    <article class="phase reveal"><span class="phase-num">05</span><div><h3>Support &amp; growth</h3><ul><li>Updates &amp; new pages</li><li>Offer campaigns</li><li>Ongoing optimisation as you grow</li></ul></div></article>
   </div>
+  <p class="mono dark-note reveal">[ RA 25h 35m · DEC +25° 35′ — PATNA, BIHAR ]</p>
 </section>
 
 <!-- WHY -->
 <section class="section">
-  <div class="wrap why-grid">
+  <div class="sec-head reveal"><span class="bracket">[ Why Ezsites ]</span><span class="mono sec-meta">FOUNDER-LED — BUILT FOR HOW INDIA BUYS</span></div>
+  <div class="why-grid">
     <div class="reveal">
-      <p class="eyebrow">Why Ezsites</p>
-      <h2>Founder-led. Built for how India buys.</h2>
-      <p class="sub">Ezsites is run by Pushkar Mishra, a Patna-based developer who has built 39 concept websites for local businesses and 15+ free tools used by shops, gyms and freelancers. When you hire Ezsites, you talk directly to the person building your product — in Hindi or English.</p>
-      <a class="btn btn-ghost" href="https://pushkar-portfolio-six.vercel.app" target="_blank" rel="noopener">Meet the founder →</a>
+      <h2 class="big-h">YOU TALK TO<br>THE BUILDER.</h2>
+      <p class="sub">Ezsites is run by Pushkar Mishra, a Patna-based developer who has built 39 concept websites for local businesses and 15+ free tools used by shops, gyms and freelancers.</p>
+      <a class="text-link" href="https://pushkar-portfolio-six.vercel.app" target="_blank" rel="noopener">Meet the founder ↗</a>
     </div>
     <ul class="why-list">
       <li class="reveal"><strong>See it before you pay</strong><span>Free concept sample first — no blind commitments.</span></li>
       <li class="reveal"><strong>Transparent starting prices</strong><span>₹4,999 / ₹12,000 / ₹19,999 tiers, final quote upfront.</span></li>
       <li class="reveal"><strong>WhatsApp-first commerce</strong><span>Bookings and orders land where your customers already are.</span></li>
-      <li class="reveal"><strong>Built for Google + AI search</strong><span>SEO, GEO and AEO baked into every build, not sold as an afterthought.</span></li>
+      <li class="reveal"><strong>Built for Google + AI search</strong><span>SEO, GEO and AEO baked into every build, not an afterthought.</span></li>
       <li class="reveal"><strong>You own everything</strong><span>Domain, hosting and code in your name from day one.</span></li>
     </ul>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="section tint">
-  <div class="wrap narrow">
-    <p class="eyebrow reveal">FAQ</p>
-    <h2 class="reveal">Website pricing, SEO, GEO &amp; AEO — questions answered</h2>
+<section id="faq" class="section">
+  <div class="sec-head reveal"><span class="bracket">[ FAQ ]</span><span class="mono sec-meta">PRICING · SEO · GEO · AEO — ANSWERED</span></div>
+  <h2 class="big-title reveal">Questions,<br>answered straight<em>.</em></h2>
+  <div class="faq-list">
     <details class="reveal"><summary>How much does a landing page cost in India?</summary><p>At Ezsites, a founder landing page starts at <strong>₹4,999</strong> — mobile-first design, WhatsApp/email lead capture, basic SEO + AEO setup, deployed live on your domain. Your final price is confirmed in a written quote after scoping, before work begins.</p></details>
     <details class="reveal"><summary>What is GEO (Generative Engine Optimisation)?</summary><p>GEO is structuring your website's content, entity information and citations so AI assistants — ChatGPT, Gemini, Perplexity — can understand, trust and recommend your business in their generated answers. As customers shift from link lists to AI answers, GEO is how you stay visible.</p></details>
     <details class="reveal"><summary>What is AEO (Answer Engine Optimisation)?</summary><p>AEO helps you win direct answers: Google featured snippets, AI Overviews and voice-search responses. It uses concise answer-first content, FAQ schema and clearly structured pages — all included in Ezsites builds.</p></details>
@@ -497,19 +530,18 @@
   </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact" class="section dark">
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <p class="eyebrow light">Start a project</p>
-      <h2>Tell us what you're building.<br>We'll reply with next steps — and a free sample where it fits.</h2>
-      <ul class="contact-list">
-        <li><span>Email</span><a href="mailto:pushkarmishra244@gmail.com">pushkarmishra244@gmail.com</a></li>
-        <li><span>Instagram</span><a href="https://www.instagram.com/ezsites.dev" target="_blank" rel="noopener">@ezsites.dev — DM “WEBSITE”</a></li>
-        <li><span>GitHub</span><a href="https://github.com/pushkarmishra244-alt" target="_blank" rel="noopener">github.com/pushkarmishra244-alt</a></li>
-        <li><span>Based in</span>Patna, Bihar — working with founders &amp; businesses across India</li>
-      </ul>
-    </div>
+<!-- CONTACT / FOOTER CTA -->
+<section id="contact" class="section dark contact">
+  <div class="sec-head reveal"><span class="bracket">[ Contact ]</span><span class="mono sec-meta">EZSITES → THE WORLD</span></div>
+  <h2 class="cta-title reveal">Got a project<br>in mind<em>?</em></h2>
+  <p class="sub light reveal">Tell us what you're building. We'll reply with next steps — and a free concept sample where it fits.</p>
+  <div class="contact-grid">
+    <ul class="contact-list reveal">
+      <li><span class="mono">[ Email ]</span><a href="mailto:pushkarmishra244@gmail.com">pushkarmishra244@gmail.com</a></li>
+      <li><span class="mono">[ Instagram ]</span><a href="https://www.instagram.com/ezsites.dev" target="_blank" rel="noopener">@ezsites.dev — DM “WEBSITE”</a></li>
+      <li><span class="mono">[ GitHub ]</span><a href="https://github.com/pushkarmishra244-alt" target="_blank" rel="noopener">github.com/pushkarmishra244-alt</a></li>
+      <li><span class="mono">[ Based in ]</span><span>Patna, Bihar — founders &amp; businesses across India</span></li>
+    </ul>
     <form class="contact-form reveal" id="contactForm">
       <label>Your name<input name="name" required autocomplete="name" placeholder="e.g. Rahul Sharma"></label>
       <label>Business / startup<input name="business" placeholder="e.g. Sharma Fitness, Patna"></label>
@@ -524,25 +556,18 @@
         </select>
       </label>
       <label>Tell us more<textarea name="message" rows="4" placeholder="What does your business do, and what should the website achieve?"></textarea></label>
-      <button class="btn btn-accent full" type="submit">Send via email →</button>
-      <p class="form-note">Opens your email app with the message ready — no spam, no fake form backend.</p>
+      <button class="btn btn-light full" type="submit">Send via email ↗</button>
+      <p class="form-note mono">OPENS YOUR EMAIL APP — NO SPAM, NO FAKE FORM BACKEND</p>
     </form>
   </div>
+  <div class="giant" aria-hidden="true">EZSITES</div>
+  <footer class="footer">
+    <span>© 2026 Ezsites · Founded by Pushkar Mishra · Patna, India</span>
+    <span class="hide-m">Concept samples shown are free homepage concepts, not client work.</span>
+    <span>Found on Google. Recommended by AI.</span>
+  </footer>
 </section>
 </main>
-
-<footer class="footer">
-  <div class="wrap footer-in">
-    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">E</span>Ezsites</a>
-    <p>Websites, SEO, GEO &amp; AEO for founders and local businesses.<br>Concept samples shown are free homepage concepts, not client work.</p>
-    <nav aria-label="Footer">
-      <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Work</a><a href="#faq">FAQ</a>
-      <a href="mailto:pushkarmishra244@gmail.com">pushkarmishra244@gmail.com</a>
-      <a href="https://www.instagram.com/ezsites.dev" target="_blank" rel="noopener">@ezsites.dev</a>
-    </nav>
-  </div>
-  <div class="wrap footer-base"><span>© 2026 Ezsites · Founded by Pushkar Mishra · Patna, India</span><span>Found on Google. Recommended by AI.</span></div>
-</footer>
 <script src="script.js" defer></script>
 </body>
 </html>

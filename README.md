@@ -3,6 +3,8 @@
 Professional website for **Ezsites**, the Patna-based web studio founded by Pushkar Mishra, building websites for startup founders and local businesses with SEO, GEO (Generative Engine Optimisation) and AEO (Answer Engine Optimisation) baked in.
 
 **Live:** https://ezsites-agency-beige.vercel.app
+
+Design: minimalist studio editorial — huge display typography, bracket section labels, monospace meta, numbered services/process, selected-works grid (concept-sample screenshots in `work/`). Redesigned 24 Dec 2026 in the style Pushkar referenced (lainagency.com), with all Ezsites content, pricing and SEO/GEO/AEO preserved.
 **Instagram:** [@ezsites.dev](https://www.instagram.com/ezsites.dev) · **Email:** pushkarmishra244@gmail.com · **Founder:** [Pushkar Mishra](https://pushkar-portfolio-six.vercel.app)
 
 ## Services & starting prices

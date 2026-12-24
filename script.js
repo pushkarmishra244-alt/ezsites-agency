@@ -1,6 +1,5 @@
 // Ezsites agency site — interactions
 (function () {
-  // Mobile menu
   var burger = document.getElementById('burger');
   var menu = document.getElementById('mobileMenu');
   if (burger && menu) {
@@ -13,46 +12,51 @@
     });
   }
 
-  // Scroll reveal
+  // Live Patna clock in nav
+  var clock = document.getElementById('clock');
+  if (clock) {
+    var tickClock = function () {
+      try {
+        clock.textContent = new Intl.DateTimeFormat('en-IN', {
+          hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Kolkata'
+        }).format(new Date());
+      } catch (e) { /* keep placeholder */ }
+    };
+    tickClock(); setInterval(tickClock, 30000);
+  }
+
+  // Scroll reveal (staggered within viewport batch)
   var els = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      entries.forEach(function (e, i) {
+        if (e.isIntersecting) {
+          e.target.style.transitionDelay = Math.min(i * 70, 280) + 'ms';
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
     els.forEach(function (el) { io.observe(el); });
   } else {
     els.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // Typing demo in hero search card
-  var typed = document.getElementById('typed');
-  var queries = [
-    'best gym near me',
-    'salon with online booking',
-    'wedding hall in Patna',
-    'startup landing page designer',
-    'cab booking for airport'
-  ];
-  if (typed && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var qi = 0, ci = queries[0].length, deleting = false;
-    function tick() {
-      var q = queries[qi];
-      if (!deleting) {
-        ci++;
-        typed.textContent = q.slice(0, ci);
-        if (ci >= q.length) { deleting = true; setTimeout(tick, 2100); return; }
-        setTimeout(tick, 55);
-      } else {
-        ci--;
-        typed.textContent = q.slice(0, ci);
-        if (ci <= 0) { deleting = false; qi = (qi + 1) % queries.length; setTimeout(tick, 350); return; }
-        setTimeout(tick, 28);
-      }
-    }
-    setTimeout(function () { deleting = true; tick(); }, 2400);
-  }
+  // Service counter follows hover/open row
+  var counter = document.getElementById('svcCounter');
+  document.querySelectorAll('.svc').forEach(function (svc, i) {
+    var set = function () { if (counter) counter.textContent = ('0' + (i + 1)).slice(-2); };
+    svc.addEventListener('mouseenter', set);
+    svc.addEventListener('toggle', function () { if (svc.open) set(); });
+  });
+
+  // Phase counter follows hovered phase
+  var phaseCounter = document.getElementById('phaseCounter');
+  document.querySelectorAll('.phase').forEach(function (phase, i) {
+    phase.addEventListener('mouseenter', function () {
+      if (phaseCounter) phaseCounter.textContent = ('0' + (i + 1)).slice(-2);
+    });
+  });
 
   // Contact form -> composes an email (no fake backend)
   var form = document.getElementById('contactForm');
@@ -62,14 +66,11 @@
       var d = new FormData(form);
       var subject = 'New project enquiry — ' + (d.get('need') || 'Website');
       var body = [
-        'Hi Ezsites,',
-        '',
+        'Hi Ezsites,', '',
         'Name: ' + (d.get('name') || ''),
         'Business / startup: ' + (d.get('business') || ''),
-        'I need: ' + (d.get('need') || ''),
-        '',
-        (d.get('message') || ''),
-        '',
+        'I need: ' + (d.get('need') || ''), '',
+        (d.get('message') || ''), '',
         '— Sent from the Ezsites website'
       ].join('\n');
       window.location.href = 'mailto:pushkarmishra244@gmail.com?subject=' +
