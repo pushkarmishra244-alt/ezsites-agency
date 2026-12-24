@@ -41,7 +41,7 @@
     ev.preventDefault();
     var d = new FormData(form);
     var body = ['Hi Ezsites,', '', 'Name: ' + (d.get('name') || ''), 'Business / startup: ' + (d.get('business') || ''), 'I need: ' + (d.get('need') || ''), '', (d.get('message') || ''), '', '— Sent from the Ezsites website'].join('\n');
-    window.location.href = 'mailto:pushkarmishra244@gmail.com?subject=' + encodeURIComponent('New project enquiry — ' + (d.get('need') || 'Website')) + '&body=' + encodeURIComponent(body);
+    window.location.href = 'mailto:pushkarmishra@ezsites.tech?subject=' + encodeURIComponent('New project enquiry — ' + (d.get('need') || 'Website')) + '&body=' + encodeURIComponent(body);
   });
 
   /* ---------- counters (services / phases) ---------- */
