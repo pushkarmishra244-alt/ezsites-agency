@@ -36,7 +36,7 @@
 
   /* ---------- services floating preview ---------- */
   var preview = document.getElementById('svcPreview'), previewImg = document.getElementById('svcPreviewImg');
-  var svcImgs = ['work/akhada.jpg', 'work/cafe.jpg', 'work/cab.jpg', 'work/salon.jpg', 'work/banquet.jpg', 'work/bakery.jpg', 'work/cafe.jpg', 'work/akhada.jpg', 'work/salon.jpg'];
+  var svcImgs = ['work/akhada.webp', 'work/cafe.webp', 'work/cab.webp', 'work/salon.webp', 'work/banquet.webp', 'work/bakery.webp', 'work/cafe.webp', 'work/akhada.webp', 'work/salon.webp'];
   var px = 0, py = 0, tx = 0, ty = 0;
   if (fine && preview) {
     window.addEventListener('mousemove', function (e) { tx = e.clientX; ty = e.clientY; }, { passive: true });
