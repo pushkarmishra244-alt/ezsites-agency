@@ -1,0 +1,22 @@
+# Ezsites — https://ezsites-agency-beige.vercel.app
+# NOTE: when ezsites.tech is connected, update the Sitemap URL below to https://ezsites.tech/sitemap.xml
+User-agent: *
+Allow: /
+
+# AI search / answer-engine crawlers are welcome (GEO/AEO)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://ezsites-agency-beige.vercel.app/sitemap.xml

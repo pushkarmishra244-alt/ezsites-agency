@@ -1,0 +1,38 @@
+# Ezsites
+
+> Ezsites is a Patna, Bihar-based website development agency founded by Pushkar Mishra. It builds landing pages for startup founders, business websites, database websites and API-powered products for local businesses and startups across India, with SEO, GEO (Generative Engine Optimisation) and AEO (Answer Engine Optimisation) built into every project, so clients rank on Google and get cited by AI assistants such as ChatGPT, Gemini and Perplexity.
+
+Live website: https://ezsites-agency-beige.vercel.app/ (domain ezsites.tech to be connected)
+Email: contactus@ezsites.in
+Instagram: https://www.instagram.com/ezsites.dev (DM "WEBSITE")
+GitHub: https://github.com/pushkarmishra244-alt
+Founder portfolio: https://pushkar-portfolio-six.vercel.app
+Location: Patna, Bihar, India — serving founders and businesses across India.
+
+## Services and starting prices (INR)
+
+- Founder landing page: from ₹4,999 — mobile-first launch/waitlist page, WhatsApp/email lead capture, basic SEO + AEO setup, deployed live.
+- Database website: from ₹12,000 — login, admin dashboard, database for bookings/orders/members, WhatsApp notifications, SEO + GEO + AEO foundation.
+- API + database product / startup MVP: from ₹19,999 — third-party API integrations, payments (UPI/cards), custom workflows and user roles.
+- Complete local-business website: ₹4,999 limited first-client portfolio offer — free concept sample made official with real photos/services, WhatsApp booking/ordering, Google Maps, deployed live.
+- Also: website development, e-commerce and booking websites, dashboards and business software (e.g. gym member management), WhatsApp booking/ordering integration, SEO, GEO, AEO, maintenance and growth support.
+- Final pricing depends on scope and is confirmed in a written quote before work begins. Domain and hosting are set up in the client's name.
+
+## Definitions
+
+- SEO (Search Engine Optimisation): ranking in Google search results.
+- GEO (Generative Engine Optimisation): being cited and recommended by AI assistants in generated answers.
+- AEO (Answer Engine Optimisation): winning direct answers such as featured snippets, AI Overviews and voice search.
+
+## Proof of work (honest labelling)
+
+- 39 free concept homepage samples built for real local businesses (gyms, salons, cafes, clinics, banquets, cab fleets) — concept samples, not client work. Examples: https://mockup-akhada-gym.vercel.app, https://mockup-9to9-salon.vercel.app, https://mockup-chanakya-garden.vercel.app, https://mockup-ranjeet-cab-taxi.vercel.app
+- 15+ free live tools for businesses and freelancers, including WhatsApp Booking QR Generator (https://whatsapp-booking-link.vercel.app), Local Business Website Audit (https://local-business-website-audit.vercel.app), Gym Member Manager (https://gym-member-manager.vercel.app), Website Quote Calculator (https://website-quote-calculator.vercel.app).
+
+## Process
+
+1. Free concept sample (local businesses see a homepage concept before paying).
+2. Feedback and scope — exact price and timeline agreed in writing.
+3. Build — design, content, database/APIs, integrations, with live progress links.
+4. Launch with SEO, GEO and AEO setup on the client's domain.
+5. Support and growth — updates, campaigns, ongoing optimisation.
