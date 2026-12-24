@@ -72,7 +72,7 @@
         '',
         '— Sent from the Ezsites website'
       ].join('\n');
-      window.location.href = 'mailto:contactus@ezsites.in?subject=' +
+      window.location.href = 'mailto:pushkarmishra244@gmail.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }

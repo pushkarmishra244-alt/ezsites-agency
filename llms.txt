@@ -3,7 +3,7 @@
 > Ezsites is a Patna, Bihar-based website development agency founded by Pushkar Mishra. It builds landing pages for startup founders, business websites, database websites and API-powered products for local businesses and startups across India, with SEO, GEO (Generative Engine Optimisation) and AEO (Answer Engine Optimisation) built into every project, so clients rank on Google and get cited by AI assistants such as ChatGPT, Gemini and Perplexity.
 
 Live website: https://ezsites-agency-beige.vercel.app/ (domain ezsites.tech to be connected)
-Email: contactus@ezsites.in
+Email: pushkarmishra244@gmail.com
 Instagram: https://www.instagram.com/ezsites.dev (DM "WEBSITE")
 GitHub: https://github.com/pushkarmishra244-alt
 Founder portfolio: https://pushkar-portfolio-six.vercel.app
