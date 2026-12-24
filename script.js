@@ -21,6 +21,20 @@
     tick(); setInterval(tick, 30000);
   }
 
+  /* ---------- dark mode toggle ---------- */
+  var themeBtn = document.getElementById('themeToggle');
+  var syncThemeBtn = function () {
+    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    if (themeBtn) { themeBtn.textContent = dark ? '[ Light ]' : '[ Dark ]'; themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false'); themeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode'); }
+  };
+  syncThemeBtn();
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('ezsites-theme', next); } catch (e) {}
+    syncThemeBtn();
+  });
+
   /* ---------- contact form ---------- */
   var form = document.getElementById('contactForm');
   if (form) form.addEventListener('submit', function (ev) {
@@ -239,7 +253,6 @@
   document.querySelectorAll('.work').forEach(function (work) {
     var imgWrap = work.querySelector('.work-img'), img = work.querySelector('img');
     if (imgWrap) gsap.fromTo(imgWrap, { clipPath: 'inset(12% 6% 12% 6%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: work, start: 'top 88%' } });
-    if (img) gsap.fromTo(img, { yPercent: -7 }, { yPercent: 2, ease: 'none', scrollTrigger: { trigger: work, start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
   });
 
   /* ---------- hero parallax out ---------- */

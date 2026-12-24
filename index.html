@@ -13,7 +13,8 @@
 <link rel="canonical" href="https://ezsites-agency-beige.vercel.app/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#f6f5f1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f5f1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121110">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ezsites — Found on Google. Recommended by AI.">
 <meta property="og:description" content="Founder landing pages from ₹4,999 · Database websites from ₹12,000 · API + database products from ₹19,999. SEO, GEO & AEO included in how we build.">
@@ -31,6 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<script>(function(){try{var t=localStorage.getItem('ezsites-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -259,6 +261,7 @@
   <div class="nav-right">
     <span class="nav-meta mono">Patna, IN — <span id="clock">--:--</span></span>
     <a class="nav-cta" href="#contact">[ Start a project ]</a>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">[ Dark ]</button>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
   <div class="mobile-menu" id="mobileMenu">
