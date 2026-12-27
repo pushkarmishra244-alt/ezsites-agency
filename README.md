@@ -62,3 +62,7 @@ python3 -m http.server 8000
 
 ---
 Contact: pushkar@ezsites.tech | Instagram @ezsites.dev
+
+## Contributing
+
+Suggestions welcome via GitHub Discussions — homepage structure, booking flow and SEO/GEO/AEO ideas for local businesses.
