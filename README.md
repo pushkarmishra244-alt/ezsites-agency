@@ -59,3 +59,6 @@ python3 -m http.server 8000
 2. Swap canonical, og:url/og:image, JSON-LD URLs, `robots.txt` sitemap line, `sitemap.xml`, `llms.txt` to https://ezsites.tech and redeploy.
 3. Verify in Google Search Console, submit sitemap.xml.
 4. Create/claim Google Business Profile (Patna) linking the site.
+
+---
+Contact: pushkar@ezsites.tech | Instagram @ezsites.dev
